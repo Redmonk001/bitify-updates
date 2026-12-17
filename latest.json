@@ -1,28 +1,16 @@
 {
     "platform":  "android",
-    "version":  "2.1.0",
-    "notes":  "Bitify 2.1.0\n\n- Top Picks rebuilt as tall song cards, never empty.\n- Home order tidied: Recents first, Top Picks beneath, Podcasts mid-feed.\n- Podcasts screen slimmed down; language bar removed.\n- Search now finds podcast shows and episodes.\n- Listening minutes stored day-by-day so the total stops shrinking.",
-    "apk":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.1.0/Bitify-2.1.0.apk",
-    "page":  "https://github.com/vishnu893-maker/bitify-updates/releases/tag/v2.1.0",
-    "apkSha256":  "a4cb33abe0220db9efc0d43cf0ddc434a2f53452860977958304357c5d1e11d7",
+    "version":  "2.1.2",
+    "notes":  "Bitify 2.1.2\n\n- Settings: proper Updates section and Legal \u0026 privacy at the very bottom.\n- Profile: connected YouTube Music / Spotify / Discord with red Disconnect and a confirmation.\n- Smaller, clearer switches; black translucent tour card with less text; new splash.\n- Recognition card: Save to liked, and Play skips the splash.\n- Liked songs sync across devices; merged count on the profile and leaderboard.\n- Account popup card restyled; Listen together opens one UI.",
+    "apk":  "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.2/Bitify-2.1.2-arm64.apk",
+    "page":  "https://github.com/Redmonk001/bitify-updates/releases/tag/v2.1.2",
+    "apkSha256":  "bd453a43701f9838abe1201051f45a8711fc14484292fca0bc736cf1c28e0d33",
     "apks":  [
                  {
                      "abi":  "arm64-v8a",
-                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.1.0/Bitify-2.1.0-arm64.apk",
-                     "sha256":  "3f3f9f687a2375add547e2246efaf0cc72e3222af622d9406661a4488d06216d",
-                     "size":  73072734
-                 },
-                 {
-                     "abi":  "x86_64",
-                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.1.0/Bitify-2.1.0-x86_64.apk",
-                     "sha256":  "bd9fc9a7b43491d14dc0a3e270b5aff634f80069d706e712bab1d2cbfcfeb7ca",
-                     "size":  79649615
-                 },
-                 {
-                     "abi":  "armeabi-v7a",
-                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.1.0/Bitify-2.1.0-arm32.apk",
-                     "sha256":  "057c5030b9fd1f2c4e9b0b252be870f258d348565e4ff381e8b2c21b4d03e28b",
-                     "size":  62898992
+                     "url":  "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.2/Bitify-2.1.2-arm64.apk",
+                     "sha256":  "bd453a43701f9838abe1201051f45a8711fc14484292fca0bc736cf1c28e0d33",
+                     "size":  73100962
                  }
              ]
 }
