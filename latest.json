@@ -1,28 +1,28 @@
 {
     "platform":  "android",
-    "version":  "2.1.2",
-    "notes":  "Bitify 2.1.2\n\n- Glass nav bar: Search now sits in its own raised circle beside the pill.\n- Dark background is shaded slate now, not pure black.\n- Podcasts load on fresh installs (live client version for anonymous search).\n- Google sign-in shows the full account picker; Switch account added in settings.\n- Every install gets a guest account, so listeners show up in admin Accounts.\n- Recognizer bubble hardened for Android 16 (no crash on enable).",
-    "apk":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.1.2/Bitify-2.1.2.apk",
-    "page":  "https://github.com/vishnu893-maker/bitify-updates/releases/tag/v2.1.2",
-    "apkSha256":  "3b0e4e1b4a3c09c9b27b8fdc1b18a09b6e0bc661600df2838587529bd7ccb5be",
+    "version":  "2.1.3",
+    "notes":  "Naya update: launcher me teen logo â€” Bitify, Ghost Headphones aur Ghost Shades. Apna pasandeeda logo Settings se chunein.",
+    "apk":  "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.3/Bitify-2.1.3.apk",
+    "page":  "https://github.com/Redmonk001/bitify-updates/releases/tag/v2.1.3",
+    "apkSha256":  "ef7ae6d9e6ca4aa614ee4f5a14fbb1e9738643dbe4dfbea1524e9cd198ee82af",
     "apks":  [
                  {
                      "abi":  "arm64-v8a",
-                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.1.2/Bitify-2.1.2-arm64.apk",
-                     "sha256":  "ee8b5ff75edbb37d6667971952ad9ed92f21c90fbebc8a64ff7c1cb4fa2e7877",
-                     "size":  73476514
+                     "url":  "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.3/Bitify-2.1.3-arm64.apk",
+                     "sha256":  "73ff8d84b4006043c1c66a1ad5526d5295985d95e7d58de9d9e32b3cc3b4a182",
+                     "size":  71496288
                  },
                  {
                      "abi":  "x86_64",
-                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.1.2/Bitify-2.1.2-x86_64.apk",
-                     "sha256":  "8b4daee70fa7bb25acf61333d714f7c1d897394efdc4ce1c0c25a57163abf2d6",
-                     "size":  80053395
+                     "url":  "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.3/Bitify-2.1.3-x86_64.apk",
+                     "sha256":  "bf5773e3334b5f1736806356b217db40f4a4baf707b03dea8469e8b45ee5dbe9",
+                     "size":  78073169
                  },
                  {
                      "abi":  "armeabi-v7a",
-                     "url":  "https://github.com/vishnu893-maker/bitify-updates/releases/download/v2.1.2/Bitify-2.1.2-arm32.apk",
-                     "sha256":  "e62fe22e203a94d6c65d295aa4c17dd54d0bdec5aea708ceddba5a86f510cef0",
-                     "size":  63302772
+                     "url":  "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.3/Bitify-2.1.3-arm32.apk",
+                     "sha256":  "1b7b22f55988a9a72c560d4aa1e40e29cda375de3a38d5ef4b4b7f9d12f84513",
+                     "size":  61322546
                  }
              ]
 }
