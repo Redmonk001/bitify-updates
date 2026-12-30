@@ -1,28 +1,28 @@
 {
-    "platform":  "android",
-    "version":  "2.1.3",
-    "notes":  "Naya update: launcher me teen logo â€” Bitify, Ghost Headphones aur Ghost Shades. Apna pasandeeda logo Settings se chunein.",
-    "apk":  "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.3/Bitify-2.1.3.apk",
-    "page":  "https://github.com/Redmonk001/bitify-updates/releases/tag/v2.1.3",
-    "apkSha256":  "ef7ae6d9e6ca4aa614ee4f5a14fbb1e9738643dbe4dfbea1524e9cd198ee82af",
-    "apks":  [
-                 {
-                     "abi":  "arm64-v8a",
-                     "url":  "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.3/Bitify-2.1.3-arm64.apk",
-                     "sha256":  "73ff8d84b4006043c1c66a1ad5526d5295985d95e7d58de9d9e32b3cc3b4a182",
-                     "size":  71496288
-                 },
-                 {
-                     "abi":  "x86_64",
-                     "url":  "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.3/Bitify-2.1.3-x86_64.apk",
-                     "sha256":  "bf5773e3334b5f1736806356b217db40f4a4baf707b03dea8469e8b45ee5dbe9",
-                     "size":  78073169
-                 },
-                 {
-                     "abi":  "armeabi-v7a",
-                     "url":  "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.3/Bitify-2.1.3-arm32.apk",
-                     "sha256":  "1b7b22f55988a9a72c560d4aa1e40e29cda375de3a38d5ef4b4b7f9d12f84513",
-                     "size":  61322546
-                 }
-             ]
+  "platform": "android",
+  "version": "2.1.4",
+  "notes": "Happy New Year from Bitify!\n\n- Enjoy two 2027 greetings that fit smaller phones and landscape screens. The close button stays clear of the artwork.\n- Open Playback and Downloads directly from the redesigned Settings screen.\n- See listening time, streaks, likes and rank progress together on your profile.\n- Explore the refreshed leaderboard and see how close you are to your next rank.\n- Find Updates at the bottom of Settings and read previous release notes even when offline.",
+  "page": "https://github.com/Redmonk001/bitify-updates/releases/tag/v2.1.4",
+  "apks": [
+    {
+      "abi": "arm64-v8a",
+      "url": "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.4/Bitify-2.1.4-arm64.apk",
+      "sha256": "6104b07df804d31c4b622375931519fd3cbb9e4c10d8bcdc31f66ffbd2f76f04",
+      "size": 73879891
+    },
+    {
+      "abi": "armeabi-v7a",
+      "url": "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.4/Bitify-2.1.4-arm32.apk",
+      "sha256": "94e8934dd73dad83962f3947d469486b306009a3595c7c78f8168df628463e00",
+      "size": 63706149
+    },
+    {
+      "abi": "x86_64",
+      "url": "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.4/Bitify-2.1.4-x86_64.apk",
+      "sha256": "78e04f7e3dd6d339a61fff2cea8ed32f3e481805e04f3d0fc53e2de4f11b8e71",
+      "size": 80456772
+    }
+  ],
+  "apk": "https://github.com/Redmonk001/bitify-updates/releases/download/v2.1.4/Bitify-2.1.4.apk",
+  "apkSha256": "2f8d5ec00e3d75a063ce3d0d4e23586e0e90309af5954b97550e79954cef15b5"
 }
